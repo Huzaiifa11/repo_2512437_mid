@@ -1,0 +1,42 @@
+header{
+    background-color: aquamarine;
+    font-family: 'Courier New', Courier, monospace;
+}
+table{
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 5px;
+
+}
+tr, th{
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 5px;
+    text-align: center;
+    margin: 0;
+}
+td{
+border: 2px solid black;
+padding: 5px;
+border-radius: 5px;
+text-align: center;
+}
+a{
+    color: red;
+}
+li{
+    color: aquamarine;
+}
+.li1{
+    color: red;
+}
+footer{
+    text-align: center;
+    float: bottom;
+    background-color: lightgray;
+}
+h2{
+    padding: 5px;
+
+}
+
